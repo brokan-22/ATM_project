@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Project - Mazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="atm-card">
+       
+        <div class="header">
+            <h1>MAZI BANK</h1>
+            <p id="msg">Welcome! Please login</p>
+        </div>
+
+        
+        <div id="login-section">
+            <input type="text" id="username-input" placeholder="Enter Name">
+            <input type="password" id="pin-input" placeholder="Enter 4-Digit Pin">
+            <button onclick="atmLogin()">Login</button>
+        </div>
+
+    
+        <div id="menu-section" style="display: none;">
+            <div class="display-screen">
+                <span id="balance-text">Current Balance: Rs. ****</span>
+            </div>
+            
+            <input type="number" id="amount-input" placeholder="Enter Amount">
+            
+            <div class="btn-grid">
+                <button onclick="atmWithdraw()" class="withdraw-btn">Withdraw</button>
+                <button onclick="atmCheckBalance()">Check Balance</button>
+                <button onclick="atmLogout()" class="logout-btn">Exit</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.ts"></script>
+</body>
+</html>
